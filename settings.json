@@ -1,0 +1,7 @@
+[
+  "--retime",
+  "--prefer-path-recipe",
+  "--pilot-first",
+  "--geometry-polish",
+  "--no-links"
+]

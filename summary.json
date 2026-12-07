@@ -1,0 +1,758 @@
+[
+  {
+    "model": "01",
+    "validator_version": "1.0.2",
+    "status": "PASS",
+    "schedule": {
+      "makespan_s": 835.200352139173,
+      "robot_completion_s": {
+        "1": 835.200352139173,
+        "2": 772.999696457304,
+        "3": 698.18283443053
+      },
+      "workload_imbalance_s": 137.01751770864303,
+      "normalized_imbalance": 0.16405347214917268
+    },
+    "shape": {
+      "passed": true,
+      "target_volume_mm3": 116840.44536179974,
+      "deposited_volume_mm3": 114907.7930433,
+      "intersection_volume_mm3": 114840.46102394006,
+      "underfill_volume_mm3": 1999.9716756700072,
+      "overfill_volume_mm3": 67.34587279000448,
+      "coverage": 0.9828827737546989,
+      "underfill_ratio": 0.017117117873669846,
+      "overfill_ratio": 0.0005763917843813936,
+      "iou": 0.9823166909547906,
+      "failed_layer_count": 0,
+      "evaluated_layer_count": 6,
+      "failed_layer_ratio": 0.0,
+      "target_mesh_volume_mm3": 116840.42720688188,
+      "target_volume_discrepancy_ratio": 1.553821591239584e-07
+    },
+    "reach": {
+      "distance_basis": "XY",
+      "passed": true,
+      "robots": [
+        {
+          "robot_id": 1,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1441.2185791444858,
+          "minimum_xy_margin_mm": 58.78142085551417,
+          "xy_utilization_ratio": 0.9608123860963239,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 2,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1475.0304519495319,
+          "minimum_xy_margin_mm": 24.96954805046812,
+          "xy_utilization_ratio": 0.9833536346330213,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 3,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 500.00004030939607,
+          "minimum_xy_margin_mm": 999.9999596906039,
+          "xy_utilization_ratio": 0.33333336020626403,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        }
+      ]
+    },
+    "collision": {
+      "passed": true,
+      "collision_event_count": 0,
+      "arm_envelope": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_safety_margin_mm": 5.871499263966314,
+        "centerline_distance_at_worst_mm": 255.8714992639663,
+        "required_distance_at_worst_mm": 250.0,
+        "capsule_surface_clearance_at_worst_mm": 55.871499263966314,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 359.7881742756495,
+        "closest_points_xy_mm": [
+          [
+            -85.94715881347656,
+            36.29361343383789
+          ],
+          [
+            132.0157012939453,
+            170.3175506591797
+          ]
+        ],
+        "tcp_positions_xy_mm": [
+          [
+            -85.94715881347656,
+            36.29361343383789
+          ],
+          [
+            132.0157012939453,
+            170.3175506591797
+          ],
+          [
+            450.0,
+            -779.4228515625
+          ]
+        ]
+      },
+      "tcp_radius": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_distance_mm": 255.8714992639663,
+        "required_distance_at_minimum_mm": 200.0,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 359.7881742756495
+      }
+    },
+    "failure_reasons": []
+  },
+  {
+    "model": "02",
+    "validator_version": "1.0.2",
+    "status": "PASS",
+    "schedule": {
+      "makespan_s": 1389.126657005081,
+      "robot_completion_s": {
+        "1": 1389.126657005081,
+        "2": 1358.637991739495,
+        "3": 1371.722491458209
+      },
+      "workload_imbalance_s": 30.48866526558595,
+      "normalized_imbalance": 0.021948081632324788
+    },
+    "shape": {
+      "passed": true,
+      "target_volume_mm3": 254007.5490016898,
+      "deposited_volume_mm3": 252187.6898576408,
+      "intersection_volume_mm3": 251784.09273609938,
+      "underfill_volume_mm3": 2223.4570395099945,
+      "overfill_volume_mm3": 403.60477156000314,
+      "coverage": 0.9912464953331933,
+      "underfill_ratio": 0.008753507713643593,
+      "overfill_ratio": 0.001588947939328048,
+      "iou": 0.989673984700893,
+      "failed_layer_count": 0,
+      "evaluated_layer_count": 8,
+      "failed_layer_ratio": 0.0,
+      "target_mesh_volume_mm3": 254007.55761969942,
+      "target_volume_discrepancy_ratio": 3.392816224325484e-08
+    },
+    "reach": {
+      "distance_basis": "XY",
+      "passed": true,
+      "robots": [
+        {
+          "robot_id": 1,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1383.3160359624378,
+          "minimum_xy_margin_mm": 116.68396403756219,
+          "xy_utilization_ratio": 0.9222106906416252,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 2,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1396.9173186001365,
+          "minimum_xy_margin_mm": 103.08268139986353,
+          "xy_utilization_ratio": 0.931278212400091,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 3,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1369.803922667475,
+          "minimum_xy_margin_mm": 130.19607733252496,
+          "xy_utilization_ratio": 0.91320261511165,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        }
+      ]
+    },
+    "collision": {
+      "passed": true,
+      "collision_event_count": 0,
+      "arm_envelope": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_safety_margin_mm": 5.090356082559055,
+        "centerline_distance_at_worst_mm": 255.09035608255905,
+        "required_distance_at_worst_mm": 250.0,
+        "capsule_surface_clearance_at_worst_mm": 55.090356082559055,
+        "pair": [
+          2,
+          3
+        ],
+        "time_s": 371.715598968619,
+        "closest_points_xy_mm": [
+          [
+            -5.8455705642700195,
+            91.41853332519531
+          ],
+          [
+            122.9313735961914,
+            -128.7804412841797
+          ]
+        ],
+        "tcp_positions_xy_mm": [
+          [
+            -900.0,
+            0.0
+          ],
+          [
+            -5.8455705642700195,
+            91.41853332519531
+          ],
+          [
+            122.9313735961914,
+            -128.7804412841797
+          ]
+        ]
+      },
+      "tcp_radius": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_distance_mm": 255.09035608255905,
+        "required_distance_at_minimum_mm": 200.0,
+        "pair": [
+          2,
+          3
+        ],
+        "time_s": 371.715598968619
+      }
+    },
+    "failure_reasons": []
+  },
+  {
+    "model": "03",
+    "validator_version": "1.0.2",
+    "status": "PASS",
+    "schedule": {
+      "makespan_s": 1291.686216542072,
+      "robot_completion_s": {
+        "1": 1291.686216542072,
+        "2": 1279.249120136157,
+        "3": 1081.170666462033
+      },
+      "workload_imbalance_s": 210.51555008003902,
+      "normalized_imbalance": 0.16297731398234072
+    },
+    "shape": {
+      "passed": true,
+      "target_volume_mm3": 197274.9745415401,
+      "deposited_volume_mm3": 194904.1936739399,
+      "intersection_volume_mm3": 194414.07582288006,
+      "underfill_volume_mm3": 2860.963946620034,
+      "overfill_volume_mm3": 490.1137687399967,
+      "coverage": 0.9854979136339584,
+      "underfill_ratio": 0.014502417010919965,
+      "overfill_ratio": 0.002484419373917058,
+      "iou": 0.9830555709848553,
+      "failed_layer_count": 0,
+      "evaluated_layer_count": 6,
+      "failed_layer_ratio": 0.0,
+      "target_mesh_volume_mm3": 197274.95446393624,
+      "target_volume_discrepancy_ratio": 1.0177472312031646e-07
+    },
+    "reach": {
+      "distance_basis": "XY",
+      "passed": true,
+      "robots": [
+        {
+          "robot_id": 1,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1490.0766387542287,
+          "minimum_xy_margin_mm": 9.923361245771275,
+          "xy_utilization_ratio": 0.9933844258361525,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 2,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1466.2510993953922,
+          "minimum_xy_margin_mm": 33.7489006046078,
+          "xy_utilization_ratio": 0.9775007329302615,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 3,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 500.00004030939607,
+          "minimum_xy_margin_mm": 999.9999596906039,
+          "xy_utilization_ratio": 0.33333336020626403,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        }
+      ]
+    },
+    "collision": {
+      "passed": true,
+      "collision_event_count": 0,
+      "arm_envelope": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_safety_margin_mm": 5.389449302468677,
+        "centerline_distance_at_worst_mm": 255.38944930246868,
+        "required_distance_at_worst_mm": 250.0,
+        "capsule_surface_clearance_at_worst_mm": 55.38944930246868,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 933.1242343902431,
+        "closest_points_xy_mm": [
+          [
+            -127.48930358886719,
+            -24.883708953857422
+          ],
+          [
+            127.8991928100586,
+            -25.581363677978516
+          ]
+        ],
+        "tcp_positions_xy_mm": [
+          [
+            -127.48930358886719,
+            -24.883708953857422
+          ],
+          [
+            127.8991928100586,
+            -25.581363677978516
+          ],
+          [
+            450.0,
+            -779.4228515625
+          ]
+        ]
+      },
+      "tcp_radius": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_distance_mm": 255.38944930246868,
+        "required_distance_at_minimum_mm": 200.0,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 933.1242343902431
+      }
+    },
+    "failure_reasons": []
+  },
+  {
+    "model": "04",
+    "validator_version": "1.0.2",
+    "status": "PASS",
+    "schedule": {
+      "makespan_s": 26266.42033814578,
+      "robot_completion_s": {
+        "1": 26256.41226697125,
+        "2": 26266.42033814578,
+        "3": 25926.361770520904
+      },
+      "workload_imbalance_s": 340.05856762487747,
+      "normalized_imbalance": 0.01294651358072659
+    },
+    "shape": {
+      "passed": true,
+      "target_volume_mm3": 6661016.84262106,
+      "deposited_volume_mm3": 6612820.779224488,
+      "intersection_volume_mm3": 6612664.033409697,
+      "underfill_volume_mm3": 48352.671104023204,
+      "overfill_volume_mm3": 157.0019017232236,
+      "coverage": 0.992740926745302,
+      "underfill_ratio": 0.007259052521025723,
+      "overfill_ratio": 2.3570260432106117e-05,
+      "iou": 0.9927175662993728,
+      "failed_layer_count": 0,
+      "evaluated_layer_count": 50,
+      "failed_layer_ratio": 0.0,
+      "target_mesh_volume_mm3": 6661016.253010974,
+      "target_volume_discrepancy_ratio": 8.851653613007187e-08
+    },
+    "reach": {
+      "distance_basis": "XY",
+      "passed": true,
+      "robots": [
+        {
+          "robot_id": 1,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1469.6846068457933,
+          "minimum_xy_margin_mm": 30.31539315420673,
+          "xy_utilization_ratio": 0.9797897378971955,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 2,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1441.0782416343777,
+          "minimum_xy_margin_mm": 58.92175836562228,
+          "xy_utilization_ratio": 0.9607188277562518,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 3,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1352.10971258943,
+          "minimum_xy_margin_mm": 147.89028741056995,
+          "xy_utilization_ratio": 0.90140647505962,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        }
+      ]
+    },
+    "collision": {
+      "passed": true,
+      "collision_event_count": 0,
+      "arm_envelope": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_safety_margin_mm": 1.9314219820277856,
+        "centerline_distance_at_worst_mm": 251.93142198202779,
+        "required_distance_at_worst_mm": 250.0,
+        "capsule_surface_clearance_at_worst_mm": 51.931421982027786,
+        "pair": [
+          1,
+          3
+        ],
+        "time_s": 3579.32488331239,
+        "closest_points_xy_mm": [
+          [
+            -60.892269134521484,
+            -103.31059265136719
+          ],
+          [
+            190.56565856933594,
+            -118.7492446899414
+          ]
+        ],
+        "tcp_positions_xy_mm": [
+          [
+            -60.892269134521484,
+            -103.31059265136719
+          ],
+          [
+            -87.33059692382812,
+            166.41339111328125
+          ],
+          [
+            190.56565856933594,
+            -118.7492446899414
+          ]
+        ]
+      },
+      "tcp_radius": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_distance_mm": 251.93142198202779,
+        "required_distance_at_minimum_mm": 200.0,
+        "pair": [
+          1,
+          3
+        ],
+        "time_s": 3579.32488331239
+      }
+    },
+    "failure_reasons": []
+  },
+  {
+    "model": "05",
+    "validator_version": "1.0.2",
+    "status": "PASS",
+    "schedule": {
+      "makespan_s": 74580.4462855352,
+      "robot_completion_s": {
+        "1": 74580.4462855352,
+        "2": 74580.30146125828,
+        "3": 74580.32758654647
+      },
+      "workload_imbalance_s": 0.1448242769256467,
+      "normalized_imbalance": 1.941853181880667e-06
+    },
+    "shape": {
+      "passed": true,
+      "target_volume_mm3": 31086145.215244643,
+      "deposited_volume_mm3": 31082707.00102988,
+      "intersection_volume_mm3": 31068302.17424048,
+      "underfill_volume_mm3": 17844.987533221614,
+      "overfill_volume_mm3": 14404.866822589933,
+      "coverage": 0.9994260130717201,
+      "underfill_ratio": 0.000574049545534209,
+      "overfill_ratio": 0.00046338543176867704,
+      "iou": 0.9989631094064261,
+      "failed_layer_count": 0,
+      "evaluated_layer_count": 350,
+      "failed_layer_ratio": 0.0,
+      "target_mesh_volume_mm3": 31085916.270923536,
+      "target_volume_discrepancy_ratio": 7.36488894558544e-06
+    },
+    "reach": {
+      "distance_basis": "XY",
+      "passed": true,
+      "robots": [
+        {
+          "robot_id": 1,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1296.425490010825,
+          "minimum_xy_margin_mm": 203.5745099891751,
+          "xy_utilization_ratio": 0.8642836600072166,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 2,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1295.1613333527334,
+          "minimum_xy_margin_mm": 204.83866664726656,
+          "xy_utilization_ratio": 0.8634408889018222,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 3,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1297.005236369042,
+          "minimum_xy_margin_mm": 202.994763630958,
+          "xy_utilization_ratio": 0.8646701575793613,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        }
+      ]
+    },
+    "collision": {
+      "passed": true,
+      "collision_event_count": 0,
+      "arm_envelope": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_safety_margin_mm": 119.3063037810577,
+        "centerline_distance_at_worst_mm": 369.3063037810577,
+        "required_distance_at_worst_mm": 250.0,
+        "capsule_surface_clearance_at_worst_mm": 169.3063037810577,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 37380.56724223967,
+        "closest_points_xy_mm": [
+          [
+            -222.90220642089844,
+            16.624244689941406
+          ],
+          [
+            96.95619201660156,
+            201.22584533691406
+          ]
+        ],
+        "tcp_positions_xy_mm": [
+          [
+            -222.90220642089844,
+            16.624244689941406
+          ],
+          [
+            96.95619201660156,
+            201.22584533691406
+          ],
+          [
+            125.90372467041016,
+            -184.615966796875
+          ]
+        ]
+      },
+      "tcp_radius": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_distance_mm": 369.3063037810577,
+        "required_distance_at_minimum_mm": 200.0,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 37380.56724223967
+      }
+    },
+    "failure_reasons": []
+  },
+  {
+    "model": "06",
+    "validator_version": "1.0.2",
+    "status": "PASS",
+    "schedule": {
+      "makespan_s": 5045.107828675565,
+      "robot_completion_s": {
+        "1": 5045.107828675565,
+        "2": 4983.82702080022,
+        "3": 4983.82702080022
+      },
+      "workload_imbalance_s": 61.28080787534418,
+      "normalized_imbalance": 0.012146580401519691
+    },
+    "shape": {
+      "passed": true,
+      "target_volume_mm3": 636120.0,
+      "deposited_volume_mm3": 627917.792391279,
+      "intersection_volume_mm3": 627917.792391279,
+      "underfill_volume_mm3": 8202.20760872001,
+      "overfill_volume_mm3": 0.0,
+      "coverage": 0.9871058800089276,
+      "underfill_ratio": 0.012894119991070882,
+      "overfill_ratio": 0.0,
+      "iou": 0.9871058800089276,
+      "failed_layer_count": 0,
+      "evaluated_layer_count": 51,
+      "failed_layer_ratio": 0.0,
+      "target_mesh_volume_mm3": 636119.9999999999,
+      "target_volume_discrepancy_ratio": 1.8300842895512612e-16
+    },
+    "reach": {
+      "distance_basis": "XY",
+      "passed": true,
+      "robots": [
+        {
+          "robot_id": 1,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 1461.8351480245644,
+          "minimum_xy_margin_mm": 38.16485197543557,
+          "xy_utilization_ratio": 0.9745567653497096,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 2,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 500.00004030939607,
+          "minimum_xy_margin_mm": 999.9999596906039,
+          "xy_utilization_ratio": 0.33333336020626403,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        },
+        {
+          "robot_id": 3,
+          "passed": true,
+          "xy_reach_radius_mm": 1500.0,
+          "maximum_xy_distance_mm": 500.00004030939607,
+          "minimum_xy_margin_mm": 999.9999596906039,
+          "xy_utilization_ratio": 0.33333336020626403,
+          "xy_violation_point_count": 0,
+          "first_xy_violation_s": null,
+          "last_xy_violation_s": null
+        }
+      ]
+    },
+    "collision": {
+      "passed": true,
+      "collision_event_count": 0,
+      "arm_envelope": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_safety_margin_mm": 541.7114515740213,
+        "centerline_distance_at_worst_mm": 791.7114515740213,
+        "required_distance_at_worst_mm": 250.0,
+        "capsule_surface_clearance_at_worst_mm": 591.7114515740213,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 44.755069729734,
+        "closest_points_xy_mm": [
+          [
+            59.0,
+            91.0
+          ],
+          [
+            450.0,
+            779.4228515625
+          ]
+        ],
+        "tcp_positions_xy_mm": [
+          [
+            59.0,
+            91.0
+          ],
+          [
+            450.0,
+            779.4228515625
+          ],
+          [
+            450.0,
+            -779.4228515625
+          ]
+        ]
+      },
+      "tcp_radius": {
+        "enabled": true,
+        "passed": true,
+        "event_count": 0,
+        "minimum_distance_mm": 791.7114515740213,
+        "required_distance_at_minimum_mm": 200.0,
+        "pair": [
+          1,
+          2
+        ],
+        "time_s": 44.755069729734
+      }
+    },
+    "failure_reasons": []
+  }
+]
